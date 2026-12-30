@@ -26,7 +26,6 @@ func New(
 	lb map[string]string,
 ) Repository {
 	return &repository{
-
 		cache,
 		db,
 		fetch,
